@@ -63,8 +63,8 @@ auditbot scan . --fail-on high
 | **Project** | **Status** | **Description** | **Stack** |
 |:--- |:--- |:--- |:--- |
 | 🛡️ **[AuditBot](https://github.com/Pratikchandrathakur/AuditBot)** | [![PyPI](https://img.shields.io/pypi/v/auditbot?style=flat-square&logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/auditbot/) | Local-first secret scanner & AI-agent guardrails (MCP server), live URL exposure auditor and AWS S3/IAM/EC2 posture checks. Published on PyPI: `pip install auditbot`. | Python, Click, MCP, Boto3, httpx |
-| 🚀 **[Secure-Pipeline](https://github.com/Pratikchandrathakur/Secure-Pipeline-Demo)** | ![Status](https://img.shields.io/badge/Phase-Architecture-blue?style=flat-square) | Designing a "Shift-Left" CI/CD workflow to implement SAST, Secret Detection, and Artifact Signing. | GitHub Actions, Semgrep, Cosign |
-| ☁️ **[Iron-Infra](https://github.com/Pratikchandrathakur/Iron-Infra)** | ![Status](https://img.shields.io/badge/Phase-Planning-lightgrey?style=flat-square) | Infrastructure as Code (IaC) blueprints for deploying hardened Linux VPS and Kubernetes clusters. | Terraform, Ansible, Bash |
+| 🚀 **[Secure-Pipeline](https://github.com/Pratikchandrathakur/Secure-Pipeline-Demo)** | [![CI](https://github.com/Pratikchandrathakur/Secure-Pipeline-Demo/actions/workflows/secure-pipeline.yml/badge.svg)](https://github.com/Pratikchandrathakur/Secure-Pipeline-Demo/actions/workflows/secure-pipeline.yml) | Shift-left CI/CD reference pipeline: AuditBot secret detection and Semgrep SAST gates, tests, then keyless Cosign signing of every build artifact. | GitHub Actions, AuditBot, Semgrep, Cosign, Docker |
+| ☁️ **[Iron-Infra](https://github.com/Pratikchandrathakur/Iron-Infra)** | [![CI](https://github.com/Pratikchandrathakur/Iron-Infra/actions/workflows/ci.yml/badge.svg)](https://github.com/Pratikchandrathakur/Iron-Infra/actions/workflows/ci.yml) | Hardened IaC: Terraform AWS VPS (SSM-only access, IMDSv2, KMS-encrypted flow logs), Ansible hardening role and a restricted Kubernetes baseline, all Checkov-scanned in CI. | Terraform, Ansible, Kubernetes, Checkov |
 
 ---
 
